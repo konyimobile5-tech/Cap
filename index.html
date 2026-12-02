@@ -47,14 +47,14 @@
                         Capacitor Leakage (စိမ့်ထွက်မှု တန်ဖိုး):
                     </label>
                     <span id="damagePercentageBadge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-red-500/20 text-red-400 border border-red-500/30">
-                        35.7% ပျက်
+                        0.0% ပျက်
                     </span>
                 </div>
                 
                 <div class="flex items-center gap-3">
-                    <input type="range" id="leakageSlider" min="0" max="560" value="200" step="5"
+                    <input type="range" id="leakageSlider" min="0" max="560" value="0" step="5"
                         class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer">
-                    <input type="number" id="leakageInput" value="200" min="0" max="560" step="5"
+                    <input type="number" id="leakageInput" value="0" min="0" max="560" step="5"
                         class="w-28 bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-red-400 font-bold focus:outline-none focus:border-red-500 transition-colors">
                 </div>
             </div>
@@ -65,9 +65,9 @@
         <div class="mt-6 w-full flex flex-wrap items-center justify-center gap-3 text-lg font-bold bg-slate-950/80 py-3 px-6 rounded-lg border border-slate-800">
             <span class="text-blue-400" id="formulaBase">560</span>
             <span class="text-slate-500">-</span>
-            <span class="text-red-400" id="formulaLeakage">200</span>
+            <span class="text-red-400" id="formulaLeakage">0</span>
             <span class="text-slate-500">=</span>
-            <span class="text-purple-400 text-2xl font-extrabold" id="formulaOutput">360</span>
+            <span class="text-purple-400 text-2xl font-extrabold" id="formulaOutput">560</span>
             <span class="text-xs font-normal text-slate-400 ml-2">(ထွက်ရှိတန်ဖိုး)</span>
         </div>
 
@@ -88,8 +88,8 @@
 
         // Fixed Base Value
         const baseValue = 560;
-        let leakageValue = 200;
-        let outputValue = 360;
+        let leakageValue = 0;
+        let outputValue = 560;
 
         // Main circuit particles
         const mainParticles = [];
@@ -368,3 +368,4 @@
     </script>
 </body>
 </html>
+```[cite: 1]
